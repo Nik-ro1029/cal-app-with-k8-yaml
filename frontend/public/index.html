@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calc" aria-label="Calculator">
+    <section class="screen" aria-live="polite">
+      <div id="expression" class="expression"></div>
+      <div id="result" class="result">0</div>
+      <div id="error" class="error" role="alert"></div>
+    </section>
+
+    <section class="keys">
+      <button class="key fn" data-action="clear">AC</button>
+      <button class="key fn" data-action="back" aria-label="Backspace">&#9003;</button>
+      <button class="key fn" data-value="%">%</button>
+      <button class="key op" data-value="/" aria-label="Divide">&divide;</button>
+
+      <button class="key" data-value="7">7</button>
+      <button class="key" data-value="8">8</button>
+      <button class="key" data-value="9">9</button>
+      <button class="key op" data-value="*" aria-label="Multiply">&times;</button>
+
+      <button class="key" data-value="4">4</button>
+      <button class="key" data-value="5">5</button>
+      <button class="key" data-value="6">6</button>
+      <button class="key op" data-value="-" aria-label="Subtract">&minus;</button>
+
+      <button class="key" data-value="1">1</button>
+      <button class="key" data-value="2">2</button>
+      <button class="key" data-value="3">3</button>
+      <button class="key op" data-value="+" aria-label="Add">+</button>
+
+      <button class="key" data-value="0">0</button>
+      <button class="key" data-value=".">.</button>
+      <button class="key fn" data-value="**" aria-label="Power">x&#696;</button>
+      <button class="key equals" data-action="equals" aria-label="Equals">=</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
