@@ -23,7 +23,7 @@ kind: Service
 metadata:
   name: cal-backend-service
 spec:
-  type: NodePort
+  type: ClusterIP
   selector:
     app: cal-backend
   ports:
@@ -46,7 +46,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: public.ecr.aws/g5m0d7r8/cal-app-tutdude:frontend-v2
+        image: public.ecr.aws/g5m0d7r8/cal-app-tutdude:frontend-v3
         ports:
         - containerPort: 3000
         env:
@@ -58,9 +58,9 @@ kind: Service
 metadata:
   name: cal-frontend-service
 spec:
-  type: NodePort
+  type: LoadBalancer
   selector:
     app: cal-frontend
   ports:
-  - port: 3000
+  - port: 80
     targetPort: 3000
